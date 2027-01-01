@@ -70,6 +70,7 @@ const organizationJsonLd = {
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <slot name="head" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />

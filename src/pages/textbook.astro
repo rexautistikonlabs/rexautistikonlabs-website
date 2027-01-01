@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = "Tissue Mechanics, Afferent Signalling, and Physiological Regulation";
+const pageUrl = "https://rexautistikonlabs.org/textbook/";
+const pdfPath = "/textbook/kim-2026-tissue-mechanics.pdf";
+const pdfUrl = "https://rexautistikonlabs.org/textbook/kim-2026-tissue-mechanics.pdf";
+
+const citationMeta: [string, string][] = [
+  ["citation_title", title],
+  ["citation_author", "Hai Young Kim"],
+  ["citation_publication_date", "2026/08/28"],
+  ["citation_publisher", "Rex Autistikon Research Foundation, Inc."],
+  ["citation_isbn", "9798997855901"],
+  ["citation_isbn", "9798997855918"],
+  ["citation_doi", "10.5281/zenodo.22149318"],
+  ["citation_language", "en"],
+  ["citation_keywords", "tissue mechanics; mechanosensation; afferent signaling; open science; research specification"],
+  ["citation_abstract_html_url", pageUrl],
+  ["citation_pdf_url", pdfUrl],
+];
+---
+
+<BaseLayout
+  title={title}
+  description="Hai Young Kim (2026), Tissue Mechanics, Afferent Signalling, and Physiological Regulation. First edition, published by Rex Autistikon Research Foundation, Inc."
+>
+  <Fragment slot="head">
+    {citationMeta.map(([name, content]) => <meta name={name} content={content} />)}
+  </Fragment>
+
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-semibold uppercase tracking-wider text-teal-800 mb-3">Book · First edition, 2026</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">{title}</h1>
+      <p class="text-xl text-slate-700 mb-4">
+        A Falsifiable Framework Linking Peripheral Mechanosensory Interfaces to Systemic Outcomes
+      </p>
+      <p class="text-lg text-slate-800 mb-10">
+        By Hai Young Kim — Founder &amp; Executive Director, Rex Autistikon Research Foundation, Inc.
+      </p>
+
+      <h2 class="text-2xl font-semibold text-slate-900 mb-4">About this book</h2>
+      <p class="text-slate-700 leading-relaxed mb-4">
+        This volume is a research programme specification. The book proposes, as a hypothesis, that
+        tissue mechanics and the nerve signals carried to the brain may be linked, and it describes how
+        to test that idea through measurements at eight interfaces.
+      </p>
+      <p class="text-slate-700 leading-relaxed mb-10">
+        It is not a diagnostic manual, a clinical manual, or a treatment guide. None of the proposed
+        claims has been tested under this framework. The book makes no causal claim regarding autism
+        or any other neurodevelopmental condition.
+      </p>
+
+      <h2 class="text-2xl font-semibold text-slate-900 mb-4">Publication details</h2>
+      <dl class="border border-slate-200 rounded-xl p-6 bg-white mb-8 grid grid-cols-1 sm:grid-cols-3 gap-x-6 gap-y-3">
+        <dt class="font-semibold text-slate-900">Author</dt>
+        <dd class="sm:col-span-2 text-slate-600">Hai Young Kim</dd>
+        <dt class="font-semibold text-slate-900">Edition and year</dt>
+        <dd class="sm:col-span-2 text-slate-600">First edition, 2026 (manuscript version 1.0, incorporating Amendment 01)</dd>
+        <dt class="font-semibold text-slate-900">Publisher</dt>
+        <dd class="sm:col-span-2 text-slate-600">Rex Autistikon Research Foundation, Inc.</dd>
+        <dt class="font-semibold text-slate-900">ISBN (print)</dt>
+        <dd class="sm:col-span-2 text-slate-600">979-8-9978559-0-1</dd>
+        <dt class="font-semibold text-slate-900">ISBN (electronic)</dt>
+        <dd class="sm:col-span-2 text-slate-600">979-8-9978559-1-8</dd>
+        <dt class="font-semibold text-slate-900">LCCN</dt>
+        <dd class="sm:col-span-2 text-slate-600">2026922951</dd>
+        <dt class="font-semibold text-slate-900">DOI</dt>
+        <dd class="sm:col-span-2 text-slate-600"><a class="text-teal-700 font-medium hover:text-teal-800" href="https://doi.org/10.5281/zenodo.22149318">10.5281/zenodo.22149318</a></dd>
+        <dt class="font-semibold text-slate-900">DOI (all versions)</dt>
+        <dd class="sm:col-span-2 text-slate-600"><a class="text-teal-700 font-medium hover:text-teal-800" href="https://doi.org/10.5281/zenodo.22149317">10.5281/zenodo.22149317</a></dd>
+        <dt class="font-semibold text-slate-900">Rights</dt>
+        <dd class="sm:col-span-2 text-slate-600">Copyright © 2026 Hai Young Kim. All rights reserved.</dd>
+      </dl>
+
+      <div class="flex flex-wrap items-center gap-6">
+        <a
+          href={pdfPath}
+          download
+          type="application/pdf"
+          class="inline-flex items-center px-6 py-3 bg-teal-700 text-white font-medium rounded-lg hover:bg-teal-800 transition-colors"
+        >Download PDF (243 pages, 1.1 MB)</a>
+        <a href="/publications/" class="text-teal-700 font-medium hover:text-teal-800">All publications →</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
